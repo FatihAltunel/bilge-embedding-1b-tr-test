@@ -1,0 +1,10 @@
+# PyTorch'u önce ayrı kur (NVIDIA ekran kartı için CUDA 12.6 sürümü):
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+# Ekran kartı yoksa:
+#   pip install torch==2.14.1
+torch==2.14.1
+sentence-transformers==6.3.0
+transformers==5.27.0
+huggingface_hub==2.7.0
+numpy==2.5.5
+matplotlib==3.11.2
