@@ -1,0 +1,67 @@
+﻿seviye;test_id;test_adi;tip;no;metin_1;metin_2;metin_3;skor_pozitif;skor_negatif;fark;sira;sonuc
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;1;Bilgisayarım aşırı ısınıyor, ne yapabilirim?;Dizüstü bilgisayarlarda fan temizliği ve termal macun yenilemek sıcaklığı düşürür.;Dizüstü bilgisayarlarda fan temizliği ve termal macun yenilemek sıcaklığı düşürür.;0,4789;0,2256;0,2533;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;2;Ev sahibine parayı hangi tarihte yatırmam gerekiyor?;Kira bedeli, sözleşmede aksi belirtilmedikçe her ayın başında ödenir.;Kira bedeli, sözleşmede aksi belirtilmedikçe her ayın başında ödenir.;0,4498;0,1522;0,2975;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;3;Üzüm bitkisinin yapraklarıyla hangi yemek yapılır?;Zeytinyağlı yaprak sarma yapmak için asma yaprakları haşlanır, pirinçli harçla doldurulup sarılır.;Zeytinyağlı yaprak sarma yapmak için asma yaprakları haşlanır, pirinçli harçla doldurulup sarılır.;0,4886;0,1076;0,3810;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;4;Rezervasyonumun tarihini değiştirebilir miyim?;Uçak biletinde değişiklik yapmak istiyorsanız havayolu şirketinin müşteri hizmetleriyle iletişime geçmelisiniz.;Uçak biletinde değişiklik yapmak istiyorsanız havayolu şirketinin müşteri hizmetleriyle iletişime geçmelisiniz.;0,5223;0,3089;0,2134;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;5;Moralimi yükseltmek için günlük alışkanlıklarım ne olmalı?;Düzenli spor yapmak ve yeterli uyumak ruh halini olumlu etkiler.;Düzenli spor yapmak ve yeterli uyumak ruh halini olumlu etkiler.;0,4156;0,1737;0,2418;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;6;Faiz kararı ve fiyat artışları hakkında son açıklama ne?;Merkez Bankası politika faizini sabit tutarak enflasyonla mücadele kararlılığını vurguladı.;Merkez Bankası politika faizini sabit tutarak enflasyonla mücadele kararlılığını vurguladı.;0,4628;0,2010;0,2617;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;7;Evcil hayvanımın kıllarının her yere dağılmasını nasıl önlerim?;Kedinizin tüy dökümünü azaltmak için düzenli tarama ve dengeli beslenme önerilir.;Kedinizin tüy dökümünü azaltmak için düzenli tarama ve dengeli beslenme önerilir.;0,4944;0,1796;0,3149;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;8;Osmanlı hangi yıl Konstantinopolis'e girdi?;Fatih Sultan Mehmet 1453'te İstanbul'u fethederek Bizans İmparatorluğu'na son verdi.;Fatih Sultan Mehmet 1453'te İstanbul'u fethederek Bizans İmparatorluğu'na son verdi.;0,4692;0,1258;0,3434;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;9;Kod yazarken tekrarlayan işlemleri kısaltmanın yolu var mı?;Python'da liste üreteçleri, döngüleri tek satırda yazmanızı sağlar.;Python'da liste üreteçleri, döngüleri tek satırda yazmanızı sağlar.;0,3875;0,2094;0,1781;1;ANLAMLI
+Orta;O1;Soru → doğru belgeyi bulma;retrieval;10;Evimin çatısına kurduğum paneller elektriği nasıl üretir?;Güneş enerjisi panelleri, ışığı doğrudan elektriğe çeviren fotovoltaik hücrelerden oluşur.;Güneş enerjisi panelleri, ışığı doğrudan elektriğe çeviren fotovoltaik hücrelerden oluşur.;0,5396;0,1895;0,3501;1;ANLAMLI
+Orta;O2;Aynı anlama gelen cümleyi tanıma;triplet;1;Toplantı yarına ertelendi.;Görüşme bir gün sonraya alındı.;Yemekhane bugün kapalı.;0,6573;0,4618;0,1955;;ANLAMLI
+Orta;O2;Aynı anlama gelen cümleyi tanıma;triplet;2;Çocuklar parkta top oynuyor.;Küçükler bahçede futbol oynuyor.;Bu ay elektrik faturası çok yüksek geldi.;0,6570;0,1442;0,5127;;ANLAMLI
+Orta;O2;Aynı anlama gelen cümleyi tanıma;triplet;3;Yeni telefonun bataryası gün boyu dayanıyor.;Yeni cihazın şarjı bütün gün gidiyor.;Kütüphane pazartesi günleri kapalıdır.;0,8860;0,2978;0,5883;;ANLAMLI
+Orta;O2;Aynı anlama gelen cümleyi tanıma;triplet;4;Doktor randevusu almak istiyorum.;Hekime muayene için sıra almak istiyorum.;Evimin anahtarını kaybettim.;0,8228;0,3470;0,4758;;ANLAMLI
+Orta;O2;Aynı anlama gelen cümleyi tanıma;triplet;5;Bu film beni çok etkiledi.;Bu sinema filmi üzerimde derin bir iz bıraktı.;Şehirler arası otobüs bileti aldım.;0,9101;0,4379;0,4722;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;1;ev;aile: ev;;0,8712;0,5812;0,2900;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;2;evlerimizden;aile: ev;;0,8476;0,5670;0,2806;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;3;evdekiler;aile: ev;;0,8573;0,5374;0,3199;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;4;kitap;aile: kitap;;0,8691;0,5650;0,3041;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;5;kitaplarımızdan;aile: kitap;;0,8611;0,5506;0,3105;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;6;kitapçıdan;aile: kitap;;0,8402;0,5087;0,3314;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;7;okul;aile: okul;;0,9173;0,5376;0,3797;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;8;okullarımızdaki;aile: okul;;0,8702;0,5101;0,3601;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;9;okuldan;aile: okul;;0,8876;0,5395;0,3481;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;10;deniz;aile: deniz;;0,8746;0,5432;0,3314;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;11;denizcilerimizin;aile: deniz;;0,7776;0,4874;0,2902;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;12;denizden;aile: deniz;;0,8576;0,5345;0,3232;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;13;araba;aile: araba;;0,9130;0,5292;0,3837;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;14;arabalarımızla;aile: araba;;0,8707;0,5154;0,3553;;ANLAMLI
+Zor;Z1;Ağır ek alan kelimeler (eklemeli yapı);groups;15;arabadaki;aile: araba;;0,9040;0,5371;0,3668;;ANLAMLI
+Zor;Z2;Türkçe karakter kullanmadan yazım;triplet;1;Çocuğun öğretmeni bugün okula gelmedi.;Cocugun ogretmeni bugun okula gelmedi.;Cocugun annesi bugun markete gitti.;0,8248;0,2866;0,5382;;ANLAMLI
+Zor;Z2;Türkçe karakter kullanmadan yazım;triplet;2;Şirketin yönetim kurulu yeni bütçeyi onayladı.;Sirketin yonetim kurulu yeni butceyi onayladi.;Sirketin yemekhanesi yeni menuyu duyurdu.;0,8689;0,5596;0,3093;;ANLAMLI
+Zor;Z2;Türkçe karakter kullanmadan yazım;triplet;3;Dün akşam İstanbul'da şiddetli yağış etkili oldu.;Dun aksam Istanbul'da siddetli yagis etkili oldu.;Dun aksam Istanbul'da buyuk bir konser verildi.;0,8807;0,6568;0,2239;;ANLAMLI
+Zor;Z2;Türkçe karakter kullanmadan yazım;triplet;4;Öğrenciler sınav sonuçlarını merakla bekliyor.;Ogrenciler sinav sonuclarini merakla bekliyor.;Ogrenciler okul gezisini merakla bekliyor.;0,9452;0,7112;0,2340;;ANLAMLI
+Zor;Z2;Türkçe karakter kullanmadan yazım;triplet;5;Güzel bir gün geçirdik, çok eğlendik.;Guzel bir gun gecirdik, cok eglendik.;Guzel bir gun degildi, cok yorulduk.;0,9200;0,7522;0,1678;;ANLAMLI
+Zor;Z3;Deyimler;triplet;1;Patronun açıklamasını duyunca yüreğine su serpildi.;Patronun açıklamasını duyunca rahatladı.;Patronun açıklamasını duyunca çok endişelendi.;0,7785;0,9101;-0,1316;;KALDI
+Zor;Z3;Deyimler;triplet;2;Yeni işe başlayınca ağzı kulaklarına vardı.;Yeni işe başlayınca çok mutlu oldu.;Yeni işe başlayınca kulağına bir ağrı girdi.;0,7879;0,7962;-0,0083;;KALDI
+Zor;Z3;Deyimler;triplet;3;Terfi haberini alınca ayakları yerden kesildi.;Terfi haberini alınca çok sevindi.;Terfi haberini alınca çok üzüldü.;0,6654;0,7805;-0,1151;;KALDI
+Zor;Z3;Deyimler;triplet;4;Çocuk bu oyuna kafayı taktı.;Çocuk bu oyuna aşırı derecede takıntılı hale geldi.;Çocuk bu oyundan hiç hoşlanmadı.;0,9508;0,7406;0,2102;;ANLAMLI
+Zor;Z3;Deyimler;triplet;5;Müdür sorumluluk alıp elini taşın altına koydu.;Müdür riski göze alarak sorumluluk üstlendi.;Müdür sorumluluktan kaçıp elini taşın altından çekti.;0,8717;0,7371;0,1346;;ANLAMLI
+Çok Zor;C1;Olumsuzlama (değil / yok / -ma);triplet;1;Bu köprüden kamyonlar geçebilir.;Kamyonların bu köprüyü kullanmasına izin var.;Bu köprüden kamyonlar geçemez.;0,9286;0,7478;0,1809;;ANLAMLI
+Çok Zor;C1;Olumsuzlama (değil / yok / -ma);triplet;2;Toplantıya herkes katıldı.;Toplantıda eksik kimse yoktu.;Toplantıya hiç kimse katılmadı.;0,8268;0,6767;0,1501;;ANLAMLI
+Çok Zor;C1;Olumsuzlama (değil / yok / -ma);triplet;3;Mağaza pazar günleri açıktır.;Dükkân pazar günü hizmet veriyor.;Mağaza pazar günleri kapalıdır.;0,8702;0,7407;0,1296;;ANLAMLI
+Çok Zor;C1;Olumsuzlama (değil / yok / -ma);triplet;4;Sınavı geçmek için yeterli puan aldı.;Sınavdan geçecek kadar puan topladı.;Sınavı geçmek için yeterli puan alamadı.;0,9460;0,7341;0,2119;;ANLAMLI
+Çok Zor;C1;Olumsuzlama (değil / yok / -ma);triplet;5;Bu yazılım Windows'ta çalışır.;Bu program Windows üzerinde sorunsuz çalışıyor.;Bu yazılım Windows'ta çalışmaz.;0,9448;0,7484;0,1964;;ANLAMLI
+Çok Zor;C2;Kim kime yaptı? (özne-nesne değişimi);triplet;1;Ali Ayşe'ye kitabı verdi.;Kitabı Ayşe'ye Ali verdi.;Ayşe Ali'ye kitabı verdi.;0,9437;0,9514;-0,0077;;KALDI
+Çok Zor;C2;Kim kime yaptı? (özne-nesne değişimi);triplet;2;Müdür çalışanı tebrik etti.;Çalışanı müdür tebrik etti.;Çalışan müdürü tebrik etti.;0,9813;0,9618;0,0195;;SINIRDA
+Çok Zor;C2;Kim kime yaptı? (özne-nesne değişimi);triplet;3;Kedi köpeği kovaladı.;Köpeği kedi kovaladı.;Köpek kediyi kovaladı.;0,8705;0,8682;0,0023;;SINIRDA
+Çok Zor;C2;Kim kime yaptı? (özne-nesne değişimi);triplet;4;Öğretmen öğrenciye ödev verdi.;Öğrenciye ödevi öğretmen verdi.;Öğrenci öğretmene ödev verdi.;0,9239;0,9162;0,0077;;SINIRDA
+Çok Zor;C2;Kim kime yaptı? (özne-nesne değişimi);triplet;5;Mehmet Zeynep'i aradı.;Zeynep'i Mehmet aradı.;Zeynep Mehmet'i aradı.;0,9455;0,9323;0,0132;;SINIRDA
+Çok Zor;C3;Çok anlamlı kelimeler (çay, yüz, demir, dil, yaz);triplet;1;Dün akşam çay demledik.;Akşam yemeğinden sonra sıcak bir içecek hazırladık.;Dün akşam çay kenarında yürüdük.;0,6899;0,8476;-0,1578;;KALDI
+Çok Zor;C3;Çok anlamlı kelimeler (çay, yüz, demir, dil, yaz);triplet;2;Aynaya bakınca yüzümün çok solgun olduğunu gördüm.;Aynada çehrem çok soluk görünüyordu.;Kutuda yüz adet boncuk vardı.;0,9339;0,4339;0,4999;;ANLAMLI
+Çok Zor;C3;Çok anlamlı kelimeler (çay, yüz, demir, dil, yaz);triplet;3;Gemi limana yanaştı ve demir attı.;Tekne iskeleye yanaşıp çapa bıraktı.;Demir ve çelik üretimi bu yıl arttı.;0,7195;0,3490;0,3705;;ANLAMLI
+Çok Zor;C3;Çok anlamlı kelimeler (çay, yüz, demir, dil, yaz);triplet;4;Dilimi yaktığım için çorba içemedim.;Ağzım yandığı için çorbayı yiyemedim.;Dil öğrenmek için her gün pratik yapıyorum.;0,9023;0,4078;0,4945;;ANLAMLI
+Çok Zor;C3;Çok anlamlı kelimeler (çay, yüz, demir, dil, yaz);triplet;5;Bu yaz tatile gideceğiz.;Bu sezonun sıcak aylarında seyahate çıkacağız.;Bana bu adresi kâğıda yaz.;0,7785;0,3901;0,3885;;ANLAMLI
+Çok Zor;C4;Sayılar (4 mü 40 mı?);triplet;1;Faiz oranı yüzde 4 oldu.;Faizler yüzde dörde ayarlandı.;Faiz oranı yüzde 40 oldu.;0,9426;0,8699;0,0727;;ANLAMLI
+Çok Zor;C4;Sayılar (4 mü 40 mı?);triplet;2;Sıcaklık bugün 5 derece olacak.;Bugün hava beş derece civarında.;Sıcaklık bugün 35 derece olacak.;0,9449;0,7591;0,1858;;ANLAMLI
+Çok Zor;C4;Sayılar (4 mü 40 mı?);triplet;3;Kargo 2 gün içinde teslim edilir.;Gönderi iki günde elinize ulaşır.;Kargo 20 gün içinde teslim edilir.;0,8399;0,8532;-0,0134;;KALDI
+Çok Zor;C4;Sayılar (4 mü 40 mı?);triplet;4;Bilet fiyatı 100 liradan başlıyor.;Biletler yüz liradan itibaren satılıyor.;Bilet fiyatı 1000 liradan başlıyor.;0,8411;0,8544;-0,0133;;KALDI
+Çok Zor;C4;Sayılar (4 mü 40 mı?);triplet;5;Sınıfta 12 öğrenci var.;Derslikte on iki öğrenci bulunuyor.;Sınıfta 120 öğrenci var.;0,9344;0,8668;0,0676;;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;1;Şifremi unuttum, nasıl yenileyebilirim?;To reset your password, click the 'Forgot password' link on the login page.;To reset your password, click the 'Forgot password' link on the login page.;0,6282;0,1406;0,4876;1;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;2;Müze hangi saatlerde ziyaret edilebilir?;The museum is open from nine to five, Tuesday through Sunday.;The museum is open from nine to five, Tuesday through Sunday.;0,6716;0,2254;0,4462;1;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;3;Makarna ne kadar pişirilmeli?;Boil the pasta for ten minutes and then drain it.;Boil the pasta for ten minutes and then drain it.;0,5601;0,1415;0,4186;1;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;4;Şirketin gelirleri bu çeyrekte nasıl değişti?;The company reported a ten percent increase in quarterly revenue.;The company reported a ten percent increase in quarterly revenue.;0,5883;0,0461;0,5423;1;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;5;Spor yapmanın kalp sağlığına faydası var mı?;Regular exercise reduces the risk of heart disease.;Regular exercise reduces the risk of heart disease.;0,6379;0,1108;0,5270;1;ANLAMLI
+Çok Zor;C5;Türkçe soru → İngilizce belge;retrieval;6;Havalimanına giden tren ne sıklıkla kalkıyor?;The train to the airport leaves every thirty minutes from platform two.;The train to the airport leaves every thirty minutes from platform two.;0,5618;0,2422;0,3196;1;ANLAMLI
